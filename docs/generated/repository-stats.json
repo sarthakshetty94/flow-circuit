@@ -5,12 +5,12 @@
       "lines": 1537
     },
     "documentation": {
-      "files": 245,
-      "lines": 49389
+      "files": 297,
+      "lines": 59978
     },
     "examples": {
-      "files": 463,
-      "lines": 117143
+      "files": 504,
+      "lines": 122952
     },
     "python_compiler": {
       "files": 0,
@@ -18,23 +18,23 @@
     },
     "registry_packages": {
       "files": 19,
-      "lines": 231
+      "lines": 227
     },
     "runtime": {
-      "files": 49,
-      "lines": 10175
+      "files": 54,
+      "lines": 12867
     },
     "self_hosted_compiler": {
-      "files": 112,
-      "lines": 119294
+      "files": 133,
+      "lines": 138276
     },
     "standard_library": {
-      "files": 131,
-      "lines": 44588
+      "files": 150,
+      "lines": 52666
     },
     "tests": {
-      "files": 852,
-      "lines": 58995
+      "files": 1415,
+      "lines": 120697
     },
     "verify_corpus": {
       "files": 1078,
@@ -42,71 +42,71 @@
     }
   },
   "badges": {
-    "examples": "463 examples",
-    "flow": "494k Flow LOC",
-    "loc": "694k LOC",
+    "examples": "504 examples",
+    "flow": "627k Flow LOC",
+    "loc": "963k LOC",
     "proofs": "1078 verify files",
-    "stdlib": "131 modules",
-    "tests": "852 tests"
+    "stdlib": "150 modules",
+    "tests": "1415 tests"
   },
-  "commit": "c7040155f89c",
-  "generated_at": "2026-10-13T00:13:20Z",
+  "commit": "b49a5262169e",
+  "generated_at": "2026-12-29T07:54:52Z",
   "languages": {
     "C": {
-      "files": 122,
-      "lines": 116895
+      "files": 139,
+      "lines": 236070
     },
     "C++": {
-      "files": 22,
-      "lines": 9379
+      "files": 18,
+      "lines": 7532
     },
     "C/C++ headers": {
-      "files": 55,
-      "lines": 11456
+      "files": 48,
+      "lines": 2838
     },
     "CSS": {
       "files": 16,
-      "lines": 4259
+      "lines": 4485
     },
     "Flow": {
-      "files": 3754,
-      "lines": 493704
+      "files": 4579,
+      "lines": 627243
     },
     "HTML": {
-      "files": 223,
-      "lines": 39957
+      "files": 365,
+      "lines": 62625
     },
     "JavaScript": {
-      "files": 201,
-      "lines": 11048
+      "files": 346,
+      "lines": 11789
     },
     "Objective-C": {
-      "files": 44,
-      "lines": 4988
+      "files": 46,
+      "lines": 7418
     },
     "Objective-C++": {
-      "files": 1,
-      "lines": 327
+      "files": 2,
+      "lines": 371
     },
     "Python": {
       "files": 35,
       "lines": 1351
     },
     "Rust": {
-      "files": 10,
-      "lines": 606
+      "files": 13,
+      "lines": 782
     },
     "Shell": {
-      "files": 4,
-      "lines": 133
+      "files": 3,
+      "lines": 153
     }
   },
   "methodology": "Tracked source files only; physical lines include comments and blanks; third_party and generated/build directories are excluded.",
   "proof_documents": 1080,
   "schema_version": 1,
   "totals": {
-    "source_files": 4487,
-    "source_lines": 694103,
-    "tracked_files": 10993
+    "source_files": 5610,
+    "source_lines": 962657,
+    "tracked_files": 15343
   }
 }
